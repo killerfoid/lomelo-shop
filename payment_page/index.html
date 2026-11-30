@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">Оплата - Lomelo Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Шапка -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">🛍️</span>
+                <span class="logo-text">Lomelo Shop</span>
+            </div>
+        </header>
+
+        <!-- Основной контент -->
+        <main class="payment-card">
+            <!-- Информация о заказе -->
+            <div class="order-info">
+                <h1 class="title">Оформление заказа</h1>
+                
+                <div class="product-details">
+                    <div class="product-icon">📦</div>
+                    <div class="product-info">
+                        <h2 class="product-name" id="productName">Telegram аккаунт</h2>
+                        <p class="product-description" id="productDesc">Физический аккаунт с гарантией</p>
+                    </div>
+                </div>
+
+                <div class="price-section">
+                    <div class="price-row">
+                        <span class="price-label">Цена товара:</span>
+                        <span class="price-value" id="basePrice">49₽</span>
+                    </div>
+                    <div class="price-row total">
+                        <span class="price-label">Итого к оплате:</span>
+                        <span class="price-value total-price" id="totalPrice">49₽</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Способы оплаты -->
+            <div class="payment-methods">
+                <h3 class="section-title">Выберите способ оплаты</h3>
+                
+                <div class="payment-option" data-method="stars">
+                    <div class="payment-option-content">
+                        <div class="payment-icon">⭐</div>
+                        <div class="payment-details">
+                            <span class="payment-name">Telegram Stars</span>
+                            <span class="payment-hint">Быстрая оплата через Telegram</span>
+                        </div>
+                    </div>
+                    <div class="payment-radio"></div>
+                </div>
+
+                <div class="payment-option" data-method="card">
+                    <div class="payment-option-content">
+                        <div class="payment-icon">💳</div>
+                        <div class="payment-details">
+                            <span class="payment-name">Банковская карта (СБП)</span>
+                            <span class="payment-hint">Оплата по номеру телефона</span>
+                        </div>
+                    </div>
+                    <div class="payment-radio"></div>
+                </div>
+
+                <div class="payment-option" data-method="send">
+                    <div class="payment-option-content">
+                        <div class="payment-icon">💸</div>
+                        <div class="payment-details">
+                            <span class="payment-name">@send</span>
+                            <span class="payment-hint">Перевод через Telegram</span>
+                        </div>
+                    </div>
+                    <div class="payment-radio"></div>
+                </div>
+            </div>
+
+            <!-- Кнопка оплаты -->
+            <button class="pay-button" id="payButton" disabled>
+                <span class="pay-button-text">Выберите способ оплаты</span>
+                <span class="pay-button-icon">→</span>
+            </button>
+
+            <!-- Информация о безопасности -->
+            <div class="security-info">
+                <span class="security-icon">🔒</span>
+                <span class="security-text">Безопасная оплата</span>
+            </div>
+        </main>
+
+        <!-- Футер -->
+        <footer class="footer">
+            <p>Нужна помощь? <a href="https://t.me/support" target="_blank">Написать в поддержку</a></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
